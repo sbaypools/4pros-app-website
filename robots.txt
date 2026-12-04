@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://4pros.app/sitemap.xml
